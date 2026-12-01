@@ -2,6 +2,7 @@
 import '~/assets/styles/tailwind.css';
 
 import { I18N, METADATA } from 'astrowind:config';
+import { officeAddress } from '~/config/office-address';
 import { getCanonical } from '~/utils/permalinks';
 
 import CommonMeta from '~/components/common/CommonMeta.astro';
@@ -43,8 +44,7 @@ const organizationSchema = {
   telephone: '+963954183399',
   address: {
     '@type': 'PostalAddress',
-    addressLocality: 'حلب',
-    addressCountry: 'SY',
+    ...officeAddress,
   },
   areaServed: [
     { '@type': 'Country', name: 'سوريا' },

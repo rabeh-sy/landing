@@ -1,6 +1,7 @@
 ---
 import { Icon } from 'astro-icon/components';
 import Logo from '~/components/Logo.astro';
+import { officeAddressLabel } from '~/config/office-address';
 import { getHomePermalink } from '~/utils/permalinks';
 
 type Link = { text?: string; href?: string; ariaLabel?: string; icon?: string };
@@ -23,7 +24,7 @@ const { socialLinks = [], secondaryLinks = [], links = [], footNote = '' } = Ast
       <div>
         <a href={getHomePermalink()} class="inline-flex"><Logo /></a>
         <p class="mt-7 max-w-lg text-base leading-8 text-white/48">استوديو برمجيات مستقل من حلب. نصمم ونبني منتجات رقمية وأنظمة أعمال واضحة وقابلة للاستمرار.</p>
-        <p class="mt-8 text-xs font-bold tracking-wide text-white/28">س.ت 23888/2025 · حلب، سوريا</p>
+        <p class="mt-8 text-xs font-bold tracking-wide text-white/28">س.ت 23888/2025 · {officeAddressLabel}</p>
       </div>
 
       <div class="grid grid-cols-2 gap-8">

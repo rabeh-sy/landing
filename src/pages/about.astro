@@ -2,6 +2,7 @@
 import Layout from '~/layouts/PageLayout.astro';
 import { getPermalink } from '~/utils/permalinks';
 import { BADENJKI_BUSINESS_URL } from '~/config/badenjki-business';
+import { officeAddressLabel } from '~/config/office-address';
 
 const metadata = {
   title: 'من نحن | شركة رابح لتطوير البرمجيات في حلب',
@@ -81,7 +82,8 @@ const structuredData = [
 
       <div class="mt-14 bg-accent p-7 sm:p-10">
         <h2 class="text-3xl font-black">تواصل مع رابح في حلب</h2>
-        <p class="mt-5 leading-8 text-[#111511]/65">مكتبنا في الجميلية، حلب. شركة رابح للتقنية م م · س.ت 23888/2025.</p>
+        <p class="mt-5 leading-8 text-[#111511]/65">{officeAddressLabel}</p>
+        <p class="text-sm leading-8 text-[#111511]/65">شركة رابح للتقنية م م · س.ت 23888/2025.</p>
         <a
           href={getPermalink('/contact')}
           class="mt-6 inline-flex min-h-12 items-center bg-[#111511] px-6 py-3 font-bold text-white"

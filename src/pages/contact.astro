@@ -1,6 +1,7 @@
 ---
 import { Icon } from 'astro-icon/components';
 import Layout from '~/layouts/PageLayout.astro';
+import { officeAddressLabel } from '~/config/office-address';
 
 const metadata = {
   title: 'تواصل مع رابح للتقنية',
@@ -73,9 +74,8 @@ const structuredData = [
 
       <div class="grid gap-10 py-12 lg:grid-cols-[0.72fr_1.28fr] lg:py-16">
         <div>
-          <p class="text-sm font-black">حلب، سوريا</p><p class="mt-2 text-sm text-[#111511]/48">
-            الجميلية · نعمل محليًا وعن بعد
-          </p>
+          <p class="text-sm font-black">{officeAddressLabel}</p>
+          <p class="mt-2 text-sm text-[#111511]/48">نعمل محليًا وعن بعد</p>
         </div>
         <div class="border-t border-[#111511]/20">
           {
