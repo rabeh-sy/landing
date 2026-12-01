@@ -1,9 +1,9 @@
 {
-  "revision": "2026-11-15",
+  "revision": "2026-11-16",
   "en": {
     "title": "Badenjki Business Privacy Policy",
     "description": "Learn how Badenjki Business handles accounts, business synchronization, AI, and data deletion.",
-    "effectiveDate": "Last updated 15 November 2026",
+    "effectiveDate": "Last updated 16 November 2026",
     "intro": "This policy explains how Badenjki Business handles personal and business data in the mobile and desktop apps and on badenjki.business.",
     "sections": [
       {
@@ -14,11 +14,11 @@
         ]
       },
       {
-        "heading": "2. Optional business sync and offline use",
+        "heading": "2. Business sync and offline use",
         "blocks": [
-          "Routine synchronization of business records is optional. Creating an account or setting up a new business requires internet access, but a new business can finish setup without uploading its workspace records when automatic sync is off. Opening an existing business on a device for the first time requires internet access to download its workspace. Once your current signed-in workspace is ready, you can continue working offline.",
+          "Creating an account or setting up a new business requires internet access. New-business setup uploads the initial workspace records before the business is ready to use. Opening an existing business on a device for the first time downloads its workspace records, including its chart of accounts. Once your current signed-in workspace is ready, you can continue working offline.",
           "Synchronized data can include customer and supplier details, products, invoices and bills, payments, inventory and point-of-sale records, accounting entries, business settings, activity history, and supported images and attachments. Our servers store this data and send it to devices enrolled in the same business. Memberships and roles control access within the app.",
-          "Automatic sync is off by default for new businesses. Authorized users can turn it on or off in Company Profile. When sync runs, pending changes can be sent to our servers. Turning off automatic sync does not delete records already stored on our servers. The retention and deletion terms below apply to those records."
+          "Automatic sync is on by default for new businesses. Authorized users can turn routine automatic sync on or off in Company Profile. Initial workspace upload or download is required to complete setup regardless of that preference. When sync runs, pending changes can be sent to our servers. Turning off automatic sync does not delete records already stored on our servers. The retention and deletion terms below apply to those records."
         ]
       },
       {
@@ -106,7 +106,7 @@
   "ar": {
     "title": "سياسة الخصوصية لتطبيق بادنجكي الإداري",
     "description": "تعرّف على كيفية تعامل بادنجكي الإداري مع الحسابات ومزامنة بيانات النشاط التجاري والذكاء الاصطناعي وحذف البيانات.",
-    "effectiveDate": "آخر تحديث في 15 تشرين الثاني 2026",
+    "effectiveDate": "آخر تحديث في 16 تشرين الثاني 2026",
     "intro": "توضح هذه السياسة كيف يتعامل بادنجكي الإداري مع البيانات الشخصية وبيانات النشاط التجاري في تطبيقَي الجوال وسطح المكتب وعلى موقع badenjki.business.",
     "sections": [
       {
@@ -117,11 +117,11 @@
         ]
       },
       {
-        "heading": "2. المزامنة الاختيارية والعمل دون اتصال",
+        "heading": "2. المزامنة والعمل دون اتصال",
         "blocks": [
-          "المزامنة الدورية لسجلات النشاط التجاري اختيارية. يتطلب إنشاء حساب أو إعداد نشاط تجاري جديد اتصالاً بالإنترنت، لكن يمكن إكمال إعداد النشاط الجديد دون رفع سجلات مساحة عمله عندما تكون المزامنة التلقائية متوقفة. وعند فتح نشاط قائم لأول مرة على جهاز، يلزم الاتصال بالإنترنت لتنزيل مساحة عمله. بعد تجهيز مساحة العمل التي سجلت الدخول إليها، يمكنك مواصلة العمل فيها دون اتصال.",
+          "يتطلب إنشاء حساب أو إعداد نشاط تجاري جديد اتصالاً بالإنترنت. يرفع إعداد النشاط الجديد سجلات مساحة العمل الأولية قبل أن يصبح النشاط جاهزاً للاستخدام. وعند فتح نشاط قائم لأول مرة على جهاز، ينزّل التطبيق سجلات مساحة عمله، بما فيها دليل الحسابات. بعد تجهيز مساحة العمل التي سجلت الدخول إليها، يمكنك مواصلة العمل فيها دون اتصال.",
           "قد تشمل البيانات المتزامنة بيانات الزبائن والموردين والمواد والفواتير والمشتريات والدفعات والمخزون وسجلات نقاط البيع والقيود المحاسبية وإعدادات النشاط التجاري وسجل النشاط والصور والمرفقات المدعومة. تخزّن خوادمنا هذه البيانات وترسلها إلى الأجهزة المسجّلة لدى النشاط التجاري نفسه. تحدد العضويات والأدوار صلاحيات الوصول داخل التطبيق.",
-          "تكون المزامنة التلقائية متوقفة افتراضياً للأنشطة التجارية الجديدة. ويمكن للمستخدمين المخوّلين تشغيلها أو إيقافها من ملف الشركة. عند إجراء المزامنة، يمكن إرسال التغييرات المعلّقة إلى خوادمنا. إيقاف المزامنة التلقائية لا يحذف السجلات المخزّنة سابقاً على خوادمنا. وتسري عليها أحكام الاحتفاظ بالبيانات وحذفها أدناه."
+          "تكون المزامنة التلقائية مفعّلة افتراضياً للأنشطة التجارية الجديدة. ويمكن للمستخدمين المخوّلين تشغيل المزامنة التلقائية الدورية أو إيقافها من ملف الشركة. يلزم إتمام الرفع أو التنزيل الأولي لمساحة العمل لإكمال الإعداد بغض النظر عن هذا التفضيل. عند إجراء المزامنة، يمكن إرسال التغييرات المعلّقة إلى خوادمنا. إيقاف المزامنة التلقائية لا يحذف السجلات المخزّنة سابقاً على خوادمنا. وتسري عليها أحكام الاحتفاظ بالبيانات وحذفها أدناه."
         ]
       },
       {
