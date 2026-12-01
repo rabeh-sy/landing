@@ -34,7 +34,7 @@ const currentPath = `/${trimSlash(new URL(Astro.url).pathname)}`;
 >
   <div class="mx-auto flex h-[84px] max-w-[1480px] items-center justify-between px-5 sm:px-8 lg:px-12">
     <a
-      class="flex shrink-0 items-center focus:outline-none focus:ring-2 focus:ring-[#9cff7e]"
+      class="flex shrink-0 items-center focus:outline-none focus:ring-2 focus:ring-accent"
       href={getHomePermalink()}
       aria-label="الرئيسية"
     >
@@ -48,7 +48,7 @@ const currentPath = `/${trimSlash(new URL(Astro.url).pathname)}`;
             class:list={[
               'relative py-2 text-sm font-bold text-white/58 transition hover:text-white',
               {
-                'text-white after:absolute after:inset-x-0 after:-bottom-1 after:h-px after:bg-[#9cff7e]':
+                'text-white after:absolute after:inset-x-0 after:-bottom-1 after:h-px after:bg-accent':
                   href === currentPath,
               },
             ]}
@@ -67,7 +67,7 @@ const currentPath = `/${trimSlash(new URL(Astro.url).pathname)}`;
             href={action.href}
             target={action.target}
             rel={action.target === '_blank' ? 'noopener noreferrer' : undefined}
-            class="inline-flex h-11 items-center gap-2 border border-white/20 px-5 text-sm font-black text-white transition hover:border-[#9cff7e] hover:bg-[#9cff7e] hover:text-[#111511]"
+            class="inline-flex h-11 items-center gap-2 border border-white/20 px-5 text-sm font-black text-white transition hover:border-accent hover:bg-accent hover:text-[#111511]"
           >
             {action.text}
             <Icon name="tabler:arrow-up-left" class="h-4 w-4" />
@@ -108,7 +108,7 @@ const currentPath = `/${trimSlash(new URL(Astro.url).pathname)}`;
               href={action.href}
               target={action.target}
               rel={action.target === '_blank' ? 'noopener noreferrer' : undefined}
-              class="flex h-14 items-center justify-center gap-2 bg-[#9cff7e] px-6 font-black text-[#111511]"
+              class="flex h-14 items-center justify-center gap-2 bg-accent px-6 font-black text-[#111511]"
             >
               {action.text}
               <Icon name="tabler:arrow-up-left" class="h-4 w-4" />

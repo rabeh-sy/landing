@@ -25,9 +25,10 @@ import '@fontsource-variable/rubik';
     --aw-font-serif: 'Rubik Variable';
     --aw-font-heading: 'Rubik Variable';
 
-    --aw-color-primary: rgb(156 255 126);
-    --aw-color-secondary: rgb(205 255 190);
-    --aw-color-accent: rgb(156 255 126);
+    --rabeh-accent-rgb: 35 225 255;
+    --aw-color-primary: rgb(var(--rabeh-accent-rgb));
+    --aw-color-secondary: #9af0ff;
+    --aw-color-accent: var(--aw-color-primary);
 
     --aw-color-text-heading: rgb(245 247 238);
     --aw-color-text-default: rgb(236 241 229);
@@ -40,7 +41,7 @@ import '@fontsource-variable/rubik';
     --aw-btn-bg-secondary: rgb(25 29 25);
 
     ::selection {
-      background-color: rgb(156 255 126);
+      background-color: var(--aw-color-accent);
       color: rgb(10 12 10);
     }
   }
@@ -50,21 +51,11 @@ import '@fontsource-variable/rubik';
     --aw-font-serif: 'Rubik Variable';
     --aw-font-heading: 'Rubik Variable';
 
-    --aw-color-primary: rgb(156 255 126);
-    --aw-color-secondary: rgb(205 255 190);
-    --aw-color-accent: rgb(156 255 126);
-
     --aw-color-text-heading: rgb(245 247 238);
     --aw-color-text-default: rgb(236 241 229);
     --aw-color-text-muted: rgb(236 241 229 / 68%);
     --aw-color-bg-page: rgb(10 12 10);
 
     --aw-color-bg-page-dark: rgb(10 12 10);
-
-
-    ::selection {
-      background-color: rgb(156 255 126);
-      color: rgb(10 12 10);
-    }
   }
 </style>

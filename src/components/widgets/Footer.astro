@@ -28,9 +28,9 @@ const { socialLinks = [], secondaryLinks = [], links = [], footNote = '' } = Ast
 
       <div class="grid grid-cols-2 gap-8">
         {links.map(({ title, links: groupLinks }) => (
-          <div><p class="mb-4 text-xs font-bold text-white/30">{title}</p><ul class="space-y-3 text-sm font-bold">{groupLinks.map(({ text, href }) => <li><a href={href} class="text-white/66 transition hover:text-[#9cff7e]">{text}</a></li>)}</ul></div>
+          <div><p class="mb-4 text-xs font-bold text-white/30">{title}</p><ul class="space-y-3 text-sm font-bold">{groupLinks.map(({ text, href }) => <li><a href={href} class="text-white/66 transition hover:text-accent">{text}</a></li>)}</ul></div>
         ))}
-        <div><p class="mb-4 text-xs font-bold text-white/30">تابعنا</p><div class="flex gap-2">{socialLinks.map(({ ariaLabel, href, icon }) => <a aria-label={ariaLabel} href={href} target="_blank" rel="noopener noreferrer" class="flex h-10 w-10 items-center justify-center border border-white/15 text-white/60 transition hover:border-[#9cff7e] hover:text-[#9cff7e]">{icon && <Icon name={icon} class="h-4 w-4" />}</a>)}</div></div>
+        <div><p class="mb-4 text-xs font-bold text-white/30">تابعنا</p><div class="flex gap-2">{socialLinks.map(({ ariaLabel, href, icon }) => <a aria-label={ariaLabel} href={href} target="_blank" rel="noopener noreferrer" class="flex h-10 w-10 items-center justify-center border border-white/15 text-white/60 transition hover:border-accent hover:text-accent">{icon && <Icon name={icon} class="h-4 w-4" />}</a>)}</div></div>
       </div>
     </div>
 
