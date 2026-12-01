@@ -11,3 +11,23 @@ import { ANALYTICS } from 'astrowind:config';
     />
   ) : null
 }
+
+<script>
+  document.addEventListener('click', (event) => {
+    if (!(event.target instanceof Element)) return;
+    const link = event.target.closest<HTMLAnchorElement>('a[href]');
+    if (!link || link.hasAttribute('data-aw-social-share')) return;
+
+    let contactMethod: string;
+    if (link.hostname === 'wa.me' && link.pathname !== '/') {
+      contactMethod = 'whatsapp';
+    } else if (link.protocol === 'mailto:' && link.pathname) {
+      contactMethod = 'email';
+    } else {
+      return;
+    }
+
+    const analytics = window as Window & { gtag?: (...args: unknown[]) => void };
+    analytics.gtag?.('event', 'contact_click', { contact_method: contactMethod });
+  });
+</script>

@@ -107,11 +107,6 @@ function recordEvent(kind: 'landing_visit' | 'download_intent', platform?: Baden
   void api('/website/session/event', { kind, platform, event_id: crypto.randomUUID() }).catch(() => undefined);
 }
 
-function track(event: string, details: Record<string, string> = {}) {
-  const layer = (window as Window & { dataLayer?: Record<string, string>[] }).dataLayer;
-  layer?.push({ event, ...details });
-}
-
 async function api(path: string, body?: Record<string, unknown>) {
   const localApi = import.meta.env.DEV && /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(apiOrigin);
   if (!apiOrigin || (!/^https:\/\//.test(apiOrigin) && !localApi)) throw new Error(copy.unavailable);
@@ -254,7 +249,8 @@ async function submitSignup() {
     if (!currentDecision(key, revision)) return;
     if (!response.accepted) throw new Error(copy.signupFailed);
     effective = { completed: true, source_code: response.source_code };
-    track('badenjki_website_signup', { source_code: response.source_code });
+    const analytics = window as Window & { gtag?: (...args: unknown[]) => void };
+    analytics.gtag?.('event', 'badenjki_website_signup', { download_platform: selected });
   } catch (error) {
     try {
       const recovered = await status();

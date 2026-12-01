@@ -37,6 +37,9 @@ const analyticsId = analytics && import.meta.env.PROD ? 'G-Y40B7NYV2Z' : null;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    {Astro.url.pathname === '/' && (
+      <meta name="google-site-verification" content="7zEs-TSy26AR4pVdN-6u9E8uNPePVqUnQqz1VfP57_o" />
+    )}
     {isPricing && <meta name="robots" content="noindex" />}
     <link rel="canonical" href={canonical} />
     <link rel="alternate" hreflang="ar" href={new URL(localizedPath('ar', page), Astro.site)} />
@@ -78,11 +81,11 @@ const analyticsId = analytics && import.meta.env.PROD ? 'G-Y40B7NYV2Z' : null;
         analyticsScript.src = 'https://www.googletagmanager.com/gtag/js?id=' + analyticsId;
         document.head.append(analyticsScript);
         window.dataLayer = window.dataLayer || [];
-        function gtag() {
+        window.gtag = function () {
           window.dataLayer.push(arguments);
-        }
-        gtag('js', new Date());
-        gtag('config', analyticsId);
+        };
+        window.gtag('js', new Date());
+        window.gtag('config', analyticsId);
       }
     </script>
     <link rel="icon" type="image/png" href={appMark.src} />

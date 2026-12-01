@@ -8,6 +8,10 @@ export const headerData = {
       href: getPermalink('/'),
     },
     {
+      text: 'خدماتنا',
+      href: getPermalink('/services/custom-software-development'),
+    },
+    {
       text: 'بادنجكي الإداري',
       href: BADENJKI_BUSINESS_URL,
     },
